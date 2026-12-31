@@ -11,16 +11,8 @@ const SEEN_VERSION = 'hometab:version';
 
 /** What changed lately, newest first. Shown from the "updated" note. */
 const NEWS: string[] = [
-  'Seven more live backdrops (aurora, above the clouds, deep space, bokeh, a grid horizon, paper and light, rain on glass), and the colour backdrops now drift.',
-  'Ten styles to pick from, each with a backdrop of its own.',
-  'The live sky is the backdrop a new page starts with, and it can follow the weather where you are: Settings, Wallpaper.',
-  'Settings has room: a wide panel with its sections down the side, and the page moves over so you can watch a change land.',
-  'The live sky is redrawn: a horizon, clouds with depth, the moon in its real phase, and the real cloud cover and wind.',
-  'A name of its own: Home Tab is now Limen Tab, part of Fozikio, with a new logo.',
-  'It no longer needs to read your browser until you allow it (Settings, Privacy).',
-  'Sharper icons and icon shapes.',
-  'The recent strip scrolls and shrinks to a button.',
-  'A Keyboard section in Settings lists every shortcut.',
+  'This is 1.0, the first stable release. The page works as it did in 0.17.1.',
+  'The code is open, under the MIT licence: github.com/Fozikio/limen-tab',
 ];
 
 const step = (...parts: Array<HTMLElement | false | null>): HTMLElement => h('div', { class: 'welcome' }, ...parts);

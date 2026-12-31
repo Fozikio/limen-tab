@@ -1,6 +1,13 @@
 # Changelog
 
-Newest first. Versions are the extension's manifest version. Everything so far is pre-release.
+Newest first. Versions are the extension's manifest version. Before 1.0.0 everything was pre-release.
+
+## 1.0.0 (2026-12-31)
+- **The first stable release.** The page works as it did in 0.17.1.
+- **The code is open**, under the MIT licence: https://github.com/Fozikio/limen-tab
+- The short description in the store says what stays on your computer (shortcuts and notes). It said "everything", but
+  the weather, sharper icons and your searches do go online once you use them.
+- Built with a newer esbuild (0.25), which closes an advisory in the build tool. Nothing of it is in the extension.
 
 ## 0.17.1 (2026-11-30)
 - **On a phone, Limen Tab opens by itself right after it is installed**, so the welcome is the first thing seen.

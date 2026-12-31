@@ -767,7 +767,7 @@ try {
     f.remove();
     return out;
   })()`);
-  check("after an update, a note offers what's new (and no welcome)", /updated to/.test(news.toast) && !news.welcome && news.items >= 3, news);
+  check("after an update, a note offers what's new (and no welcome)", /updated to/.test(news.toast) && !news.welcome && news.items >= 1, news);
   // a damaged backup or saved state still starts: settings of the wrong kind fall back to their defaults
   const damaged = await page.evaluate(`(async () => {
     const { state } = await chrome.storage.local.get('state');
