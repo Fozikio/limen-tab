@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "Limen Tab",
+  "short_name": "Limen",
+  "author": "Fozikio",
+  "version": "0.17.1",
+  "description": "A calm new tab: your shortcuts under a sky that follows the weather. Everything stays on this computer. Part of Fozikio.",
+  "chrome_url_overrides": {
+    "newtab": "index.html"
+  },
+  "permissions": ["storage", "unlimitedStorage", "favicon", "search"],
+  "optional_permissions": ["bookmarks", "history", "sessions", "topSites", "tabs"],
+  "optional_host_permissions": ["http://*/*", "https://*/*"],
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAjIzRKwcR8hMyGRyMs7ckrIyzqhrYfMULiYkj+ak2EqJNR505Vq2+Zd96IrCVwV8RCOhYuh6XeQU7liOrhVuphrCoVPHwCCoV0/lkl9zHofo9hhIrDPR0+z+91ydXy0zbxvnWJk7bTUYsnH08kDVo77dfpKZuBXNTsK2pIH0vc/Vcy8rWkeRyHaI6waPAnsRjCVzmUXnqpcQth7AI7RyaeUQvogLpab7CGcQ0fPVUhyejGunsrmrz2YYlV4Wc4Yfjf8IsEIKtcY8301aMCyShyfHZzHCm680O8A11UB1npK2M5KBinov8AwQ3bdEjHHhw5d7NGyc9usBNHswi4cpI4wIDAQAB",
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  }
+}

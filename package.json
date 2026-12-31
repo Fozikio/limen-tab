@@ -1,0 +1,19 @@
+{
+  "name": "home-tab",
+  "version": "0.17.1",
+  "private": true,
+  "type": "module",
+  "description": "A private new-tab page for Edge/Chrome: icon grid, search, wallpapers, widgets, bookmarks and history.",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "tsc --noEmit && node build.mjs",
+    "icons": "python scripts/make-icons.py",
+    "test:e2e": "node test/e2e.mjs",
+    "pack": "node scripts/pack.mjs"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.0.287",
+    "esbuild": "^0.25.12",
+    "typescript": "^5.6.3"
+  }
+}
